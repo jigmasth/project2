@@ -1,0 +1,11 @@
+# Install dependency
+pip install scapy
+
+# Run scan
+sudo python3 network_scanner.py 192.168.1.0/24
+
+# With port scanning
+sudo python3 network_scanner.py 192.168.1.0/24 --ports
+
+# Export results
+sudo python3 network_scanner.py 192.168.1.0/24 --ports --output results.json
